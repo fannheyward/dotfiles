@@ -69,10 +69,11 @@
   "inlayHint.display": false,
   "javascript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": true,
   "json.schemaDownload.trustedDomains": {
-    "https://json.schemastore.org": true,
-    "https://www.schemastore.org": true,
     "https://biomejs.dev": true,
-    "https://paseo.sh": true
+    "https://json.schemastore.org": true,
+    "https://paseo.sh": true,
+    "https://static.modelcontextprotocol.io": true,
+    "https://www.schemastore.org": true
   },
   "languageserver": {},
   "links.highlight": true,
