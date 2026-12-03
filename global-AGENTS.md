@@ -26,7 +26,8 @@ This file defines cross-project defaults. Apply system and developer instruction
 - When isolated tests are necessary, list relevant failure scenarios before implementation. Write unit tests before the implementation they verify.
 - Run the smallest relevant checks during development. Run the full E2E suite only at final verification when required by the task or repository. Expand or repeat checks only for new changes, failures, or unresolved risks.
 - For low-impact, reversible changes, add tests only for meaningful behavior beyond restating implementation.
-- After changes stop, the primary agent checks the complete task-owned diff or artifact against completion criteria and finishes verification and corrections within scope. Report completed and omitted checks, with reasons and authorization limits.
+- If implementation produced Git changes, follow the `$f-review` workflow in `~/.agents/skills/f-review/SKILL.md` on a snapshot containing only this task's changes, including new files. Check each finding against the requirements and evidence. Fix confirmed issues within scope and verify each fix with the original reproduction or a focused check.
+- After changes stop, the primary agent checks the complete task-owned diff or artifact against completion criteria and finishes verification and corrections within scope. Report completed checks and explain any omitted checks, unresolved findings, or authorization limits.
 
 ## UI Design Principles
 
