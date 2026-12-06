@@ -3,7 +3,7 @@ rex.bind("cmd+left", "client.tab.previous")
 
 -- >>> leaf >>>
 -- Managed by `leaf rex install`; `leaf rex uninstall` removes it.
--- plugin: 98438837df986f12
+-- plugin: a0bc37c27a208a88
 dofile("/Users/fannheyward/.config/rex/plugins/leaf/init.lua").setup({ bin = { "/opt/homebrew/bin/leaf" } })
--- open: idle
+-- open: idle dither
 -- <<< leaf <<<
