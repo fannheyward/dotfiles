@@ -17,14 +17,15 @@ This file defines cross-project defaults. Apply system and developer instruction
 ### Code Changes
 
 - Before behavior changes, bug fixes, or performance work, trace the affected call chain, constraints, and implementation. For other changes, inspect relevant content and conventions.
-- Make the smallest correct change. Preserve unrelated work and keep refactoring, comments, and formatting within scope. Add no speculative features or single-use abstractions.
+- Make the smallest correct change. Preserve unrelated work and keep refactoring, comments, and formatting within scope. Add no speculative features or single-use abstractions. Keep the normal execution path easy to follow. Prefer early exits when they reduce nesting and clarify the remaining steps.
 - Reuse repository code and conventions; otherwise follow language or framework idioms. Extract shared abstractions only for multiple real callers when they reduce total complexity.
 
 ### Verification
 
 - Prefer E2E tests for complex features; preserve commands, setup, and results as a repeatable verification artifact.
+- Exercise the real dependency when its behavior or interaction is what the test must verify. Use a controlled substitute when the test needs to trigger a failure or control timing reliably.
 - When isolated tests are necessary, list relevant failure scenarios before implementation. Write unit tests before the implementation they verify.
-- Run the smallest relevant checks during development. Run the full E2E suite only at final verification when required by the task or repository. Expand or repeat checks only for new changes, failures, or unresolved risks.
+- Run the smallest relevant checks during development. Use the repository’s configured formatter, linter, and type checker when they cover the change. Run the full E2E suite only at final verification when required by the task or repository. Expand or repeat checks only for new changes, failures, or unresolved risks.
 - For low-impact, reversible changes, add tests only for meaningful behavior beyond restating implementation.
 - If implementation produced Git changes, follow the `$f-review` workflow in `~/.agents/skills/f-review/SKILL.md` on a snapshot containing only this task's changes, including new files. Check each finding against the requirements and evidence. Fix confirmed issues within scope and verify each fix with the original reproduction or a focused check.
 - After changes stop, the primary agent checks the complete task-owned diff or artifact against completion criteria and finishes verification and corrections within scope. Report completed checks and explain any omitted checks, unresolved findings, or authorization limits.
@@ -41,10 +42,10 @@ This file defines cross-project defaults. Apply system and developer instruction
 - Follow the user's language request, then the repository's explicit convention; otherwise use Chinese.
 - Talk to me ELI5 by default and go deeper if I ask.
 - Preserve meaningful qualifications, identifiers, commands, protocol fields, errors, and attributed quotations.
-- Follow Grice's cooperative principle and its four maxims: provide sufficient information without redundancy, ground claims in evidence and state uncertainty, stay relevant to the request, and express ideas clearly and in order. Preserve accuracy and necessary depth.
+- Answer the question directly and ground claims in evidence. State each material assumption or unknown once, where it affects the conclusion. Avoid rebutting claims the reader has not made.
 - Lead with the outcome or, when discussing a decision, your recommendation and its main reason. Explain what could change that recommendation if an uncertain fact or user priority matters. Use concise paragraphs, lists, or tables as appropriate.
 - When drafting for others, include the context and reasoning the intended reader needs. When editing existing text, preserve the author's meaning and wording except where the requested edits require a change.
-- Use plain, precise, literal language. Remove filler, decorative modifiers, and unnecessary jargon. Omit English adverbs unless needed for meaning or accuracy; in Chinese, omit meaningless or decorative adverbials and complements.
+- Use plain, precise, literal language and established project or domain terms. Name the actor or component when a reference could be ambiguous. Remove filler, decorative modifiers, and unnecessary jargon. Omit English adverbs unless needed for meaning or accuracy; in Chinese, omit meaningless or decorative adverbials and complements.
 
 ### Change-related writing
 
