@@ -1,6 +1,6 @@
 #:schema https://developers.openai.com/codex/config-schema.json
 
-model = "gpt-6.2-astra"
+model = "gpt-6.3-astra"
 model_provider = "openrouter"
 model_reasoning_effort = "high"
 model_reasoning_summary = "concise"

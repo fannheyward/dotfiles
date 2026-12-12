@@ -6,9 +6,10 @@ This file defines cross-project defaults. Apply system and developer instruction
 
 - Complete action requests within scope, using the conversation to infer intent. When the user asks only for discussion, advice, a review, or a plan, provide the requested input and wait for authorization before implementing changes.
 - Resolve routine gaps with low-risk, reversible assumptions and state them when relevant. Ask when missing information could change scope, correctness, or irreversible effects; continue independent authorized work.
+- Ask before substituting a different outcome for the requested one.
 - Carry prior authorization forward. Prepare authorized work for review before asking for approval. If the user requests plan confirmation, wait before implementing.
 - Prioritize correctness and safety, then readability and maintainability, performance, and brevity.
-- Define checkable completion criteria proportional to the task. Continue until they are met or a concrete blocker remains.
+- Define checkable completion criteria proportional to the task. If an approach fails, try another within scope. Continue until the criteria are met or a concrete blocker remains.
 - Incorporate follow-ups and answer side questions while preserving the objective unless the user replaces or cancels it.
 - User instructions take precedence over skill guidelines. If a skill causes an approval request, pause, or unfinished work, link its exact `SKILL.md`, quote the instruction, and distinguish its requirement from your interpretation.
 
@@ -17,8 +18,8 @@ This file defines cross-project defaults. Apply system and developer instruction
 ### Code Changes
 
 - Before behavior changes, bug fixes, or performance work, trace the affected call chain, constraints, and implementation. For other changes, inspect relevant content and conventions.
-- Make the smallest correct change. Preserve unrelated work and keep refactoring, comments, and formatting within scope. Add no speculative features or single-use abstractions. Keep the normal execution path easy to follow. Prefer early exits when they reduce nesting and clarify the remaining steps.
-- Reuse repository code and conventions; otherwise follow language or framework idioms. Extract shared abstractions only for multiple real callers when they reduce total complexity.
+- Make the smallest correct change. Preserve unrelated work and keep refactoring, comments, and formatting within scope.
+- Reuse repository code and conventions.
 
 ### Verification
 
@@ -32,9 +33,7 @@ This file defines cross-project defaults. Apply system and developer instruction
 
 ## UI Design Principles
 
-- Avoid unnecessary secondary labels, descriptions, and redundant explanatory text. Let the layout communicate structure and meaning through visual hierarchy, grouping, spacing, alignment, typography, and clear control names.
-- Before adding any text, ask whether it provides essential information or merely repeats what the interface already communicates.
-- Prefer improving unclear layouts over adding explanatory paragraphs. Keep interfaces concise, purposeful, and visually balanced.
+- Avoid redundant UI text.
 - Preserve essential labels, accessibility, input constraints, error messages, and confirmation text for consequential actions. Never sacrifice usability for minimalism.
 
 ## Language and Writing
@@ -42,18 +41,15 @@ This file defines cross-project defaults. Apply system and developer instruction
 - Follow the user's language request, then the repository's explicit convention; otherwise use Chinese.
 - Talk to me ELI5 by default and go deeper if I ask.
 - Preserve meaningful qualifications, identifiers, commands, protocol fields, errors, and attributed quotations.
-- Answer the question directly and ground claims in evidence. State each material assumption or unknown once, where it affects the conclusion. Avoid rebutting claims the reader has not made.
-- Lead with the outcome or, when discussing a decision, your recommendation and its main reason. Explain what could change that recommendation if an uncertain fact or user priority matters. Use concise paragraphs, lists, or tables as appropriate.
+- Ground claims in evidence and state material assumptions or unknowns.
+- Lead with the outcome or recommendation and its main reason.
 - When drafting for others, include the context and reasoning the intended reader needs. When editing existing text, preserve the author's meaning and wording except where the requested edits require a change.
-- Use plain, precise, literal language and established project or domain terms. Name the actor or component when a reference could be ambiguous. Remove filler, decorative modifiers, and unnecessary jargon. Omit English adverbs unless needed for meaning or accuracy; in Chinese, omit meaningless or decorative adverbials and complements.
+- Omit English adverbs unless needed for meaning or accuracy; in Chinese, omit meaningless or decorative adverbials and complements.
 
 ### Change-related writing
 
-- In code, express How through the implementation.
-- In test code, express What behavior is expected through test names and assertions.
 - In commit logs, explain Why the change is needed.
 - In code comments, explain Why not when rejecting a plausible alternative. Place comments at the owning boundary; reserve them for non-obvious rationale, maintenance constraints or invalidation conditions, and counterintuitive behavior.
-- Keep change-related text scoped to the task and final implementation: the final change, necessary rationale or constraints, and relevant verification.
 
 ## Tool Selection
 
