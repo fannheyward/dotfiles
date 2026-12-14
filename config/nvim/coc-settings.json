@@ -72,6 +72,7 @@
     "https://biomejs.dev": true,
     "https://json.schemastore.org": true,
     "https://paseo.sh": true,
+    "https://raw.githubusercontent.com": true,
     "https://static.modelcontextprotocol.io": true,
     "https://www.schemastore.org": true
   },

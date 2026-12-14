@@ -413,6 +413,7 @@ xmap <silent> <C-s> <Plug>(coc-range-select)
 " Lua {{{{
 lua <<EOF
 vim.schedule(function()
+  require('vim._core.ui2').enable({ enable = true })
   require('vim.lsp.log').set_level(vim.log.levels.OFF)
   require("origami").setup()
   require('hlslens').setup({ calm_down = true })

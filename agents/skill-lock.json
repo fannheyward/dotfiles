@@ -139,15 +139,15 @@
       "updatedAt": "2026-11-26T12:33:53.335Z"
     },
     "f-unslop": {
-      "commit": "68a454d02e7d8c8e0c80412c88a0f79e76fa48f2",
-      "installedAt": "2026-11-24T02:20:03.935Z",
+      "commit": "432963b88ed7e37ecc5bb84492702802a9aaa39d",
+      "installedAt": "2026-12-14T04:03:21.774Z",
       "pluginName": "fannheyward-skills",
-      "skillFolderHash": "9dc78158ded398e265dbd3c4b0c92a437fa2d994",
+      "skillFolderHash": "1e4997f3ea8247c00bcf189330c343b5436c3a65",
       "skillPath": "skills/f-unslop/SKILL.md",
       "source": "fannheyward/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/fannheyward/skills.git",
-      "updatedAt": "2026-12-12T12:23:51.086Z"
+      "updatedAt": "2026-12-14T05:00:21.982Z"
     },
     "grill-with-docs": {
       "installedAt": "2026-11-04T01:21:02.770Z",
@@ -296,15 +296,15 @@
       "updatedAt": "2026-12-05T01:22:34.445Z"
     },
     "setup-matt-pocock-skills": {
-      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "installedAt": "2026-11-04T01:20:47.192Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "d14c4967adc140222e740cacb0080c1e1bad83b3",
+      "skillFolderHash": "c85acd4903824897834415e21a54643ca9b9c4c9",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-12T12:23:47.605Z"
+      "updatedAt": "2026-12-14T02:27:58.249Z"
     },
     "tdd": {
       "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
