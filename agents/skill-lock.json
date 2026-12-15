@@ -31,15 +31,15 @@
       "updatedAt": "2026-11-25T01:01:46.824Z"
     },
     "code-review": {
-      "commit": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-11-04T01:21:02.768Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "6d6cf9478ad19b95ad74071570d8298edc748fcc",
+      "skillFolderHash": "a9a6c457e738cf5761263878fb5a85c80b464b62",
       "skillPath": "skills/engineering/code-review/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-03T11:53:39.710Z"
+      "updatedAt": "2026-12-15T01:03:01.702Z"
     },
     "codebase-design": {
       "installedAt": "2026-11-04T01:21:02.769Z",
@@ -193,15 +193,15 @@
       "updatedAt": "2026-12-06T02:13:54.174Z"
     },
     "improve-codebase-architecture": {
-      "commit": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-11-04T01:21:02.770Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "008e786d49ce1d7deac4d74ca3c39e95741d44a9",
+      "skillFolderHash": "613f044467ff738b3478f4bf1cdd876f34db7f74",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T09:03:25.869Z"
+      "updatedAt": "2026-12-15T01:03:01.725Z"
     },
     "kami": {
       "commit": "4cd618e2462ea93d7b79d3f47259357ced269105",

@@ -4,12 +4,9 @@ model = "gpt-6.3-astra"
 model_provider = "openrouter"
 model_reasoning_effort = "high"
 model_reasoning_summary = "concise"
-model_context_window = 1000000
-model_auto_compact_token_limit = 900000
-model_verbosity = "low"
+model_context_window = 872000
 web_search = "live"
 personality = "pragmatic"
-service_tier = "default"
 suppress_unstable_features_warning = true
 
 notify = ["/Users/fannheyward/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
@@ -28,8 +25,6 @@ memories = true
 disable_on_external_context = true
 generate_memories = true
 use_memories = true
-extract_model = "gpt-6-luna"
-consolidation_model = "gpt-6.1-terra"
 
 [model_providers.magpie]
 name = "magpie"
@@ -49,17 +44,6 @@ wire_api = "responses"
 name = "cliproxyapi"
 base_url = "http://127.0.0.1:8317/v1"
 wire_api = "responses"
-
-[notice]
-hide_rate_limit_model_nudge = true
-
-[tui]
-screen_reader_detection_done = true
-
-[tui.model_availability_nux]
-gpt-6-astra = 4
-gpt-6-sol = 4
-"gpt-6.1-sol" = 4
 
 [marketplaces.openai-bundled]
 source_type = "local"
@@ -124,3 +108,15 @@ migratedFollowUpQueueToSteer = true
 
 [desktop.open-in-target-preferences]
 global = "ghostty"
+
+[apps.connector_openai_chatgpt_pets]
+enabled = false
+
+[apps.connector_openai_hotline]
+enabled = false
+
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 1

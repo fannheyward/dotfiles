@@ -11,6 +11,7 @@ certifi
 cffi
 cmake
 curl
+curl-impersonate
 dav1d
 deno
 drift
@@ -66,6 +67,8 @@ lpeg
 luajit
 luv
 lz4
+lzo
+mdexclude
 merve
 miniserve
 mole
