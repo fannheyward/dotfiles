@@ -19,17 +19,6 @@
     "zed"
   ],
   "skills": {
-    "chief-of-staff": {
-      "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
-      "installedAt": "2026-11-04T01:22:27.840Z",
-      "pluginName": "mattpocock-skills",
-      "skillFolderHash": "8fc1744b18b8c241fc6ec6f633d9c701e9be58cf",
-      "skillPath": "skills/in-progress/chief-of-staff/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-11-25T01:01:46.824Z"
-    },
     "code-review": {
       "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-11-04T01:21:02.768Z",
@@ -117,15 +106,15 @@
       "updatedAt": "2026-11-26T12:34:02.446Z"
     },
     "f-review": {
-      "commit": "ba9feeb179283467439c461f49137e0ded99a29e",
+      "commit": "703ded8fc84a999c16cab3e7bb98474b9e3b5120",
       "installedAt": "2026-11-24T02:19:28.329Z",
       "pluginName": "fannheyward-skills",
-      "skillFolderHash": "a74f03807e7b8d151d53239e650e4d268fe0876a",
+      "skillFolderHash": "355a8c61695223a10ac9fab91194f3475d75ec90",
       "skillPath": "skills/f-review/SKILL.md",
       "source": "fannheyward/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/fannheyward/skills.git",
-      "updatedAt": "2026-12-01T11:26:56.412Z"
+      "updatedAt": "2026-12-16T06:38:55.178Z"
     },
     "f-sharpen": {
       "commit": "9b9fccbe140b9375bf48a1df5a6b66d5b3a93197",
@@ -171,15 +160,15 @@
       "updatedAt": "2026-12-09T12:40:50.041Z"
     },
     "implement": {
-      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "commit": "295a2de07ad67c3a37665d2784377a030dcffac4",
       "installedAt": "2026-11-04T01:21:02.770Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "32be9fae74e687e927c5ed2c7ebe72e8ba40180b",
+      "skillFolderHash": "13f634ff0bde6f39cc7dc02bd775e9b685b70178",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-05T01:22:33.470Z"
+      "updatedAt": "2026-12-15T09:58:42.671Z"
     },
     "implement-spec": {
       "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
@@ -212,46 +201,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/tw93/kami.git",
       "updatedAt": "2026-12-04T06:46:17.962Z"
-    },
-    "ponytail": {
-      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-      "installedAt": "2026-12-05T07:06:04.033Z",
-      "skillFolderHash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
-      "skillPath": "skills/ponytail/SKILL.md",
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-12-05T07:06:04.033Z"
-    },
-    "ponytail-audit": {
-      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-      "installedAt": "2026-12-05T07:06:04.048Z",
-      "skillFolderHash": "0c1468092a2b011b7acd369becea098f0c17f1c0",
-      "skillPath": "skills/ponytail-audit/SKILL.md",
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-12-05T07:06:04.048Z"
-    },
-    "ponytail-debt": {
-      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-      "installedAt": "2026-12-05T07:06:04.051Z",
-      "skillFolderHash": "16c3b7953629510afa8f061f0fefa61a104e3020",
-      "skillPath": "skills/ponytail-debt/SKILL.md",
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-12-05T07:06:04.051Z"
-    },
-    "ponytail-review": {
-      "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
-      "installedAt": "2026-12-05T07:06:04.053Z",
-      "skillFolderHash": "9b36c08f8b581ba4ba1c6a77f63b17ba6c91eda9",
-      "skillPath": "skills/ponytail-review/SKILL.md",
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-12-12T07:42:07.293Z"
     },
     "pr": {
       "installedAt": "2026-09-30T01:00:48.232Z",
@@ -296,15 +245,15 @@
       "updatedAt": "2026-12-05T01:22:34.445Z"
     },
     "setup-matt-pocock-skills": {
-      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "installedAt": "2026-11-04T01:20:47.192Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "c85acd4903824897834415e21a54643ca9b9c4c9",
+      "skillFolderHash": "0b4c5caae7759a359178e2958ee89643864ab5c1",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-14T02:27:58.249Z"
+      "updatedAt": "2026-12-16T11:26:42.000Z"
     },
     "tdd": {
       "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
