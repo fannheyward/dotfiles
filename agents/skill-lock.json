@@ -11,12 +11,14 @@
     "fx",
     "gemini-cli",
     "github-copilot",
+    "goose",
     "kilo",
     "kimi-code-cli",
     "opencode",
     "pi",
     "warp",
-    "zed"
+    "zed",
+    "zencoder"
   ],
   "skills": {
     "code-review": {
@@ -61,6 +63,17 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-05T01:22:32.733Z"
     },
+    "f-correct": {
+      "commit": "0b2713ee3d0d066e37bbc7eef3b107e3c1f5d295",
+      "installedAt": "2026-12-17T01:08:41.475Z",
+      "pluginName": "fannheyward-skills",
+      "skillFolderHash": "440caf9ae2f9c6bfaa99af8992c56c691876ecbd",
+      "skillPath": "skills/f-correct/SKILL.md",
+      "source": "fannheyward/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fannheyward/skills.git",
+      "updatedAt": "2026-12-17T01:08:41.475Z"
+    },
     "f-delete-comment": {
       "commit": "68a454d02e7d8c8e0c80412c88a0f79e76fa48f2",
       "installedAt": "2026-12-04T01:08:20.824Z",
@@ -71,6 +84,17 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/fannheyward/skills.git",
       "updatedAt": "2026-12-12T12:23:50.394Z"
+    },
+    "f-in-your-own-words": {
+      "commit": "0b2713ee3d0d066e37bbc7eef3b107e3c1f5d295",
+      "installedAt": "2026-12-17T01:08:41.475Z",
+      "pluginName": "fannheyward-skills",
+      "skillFolderHash": "aa26642caabd62584bf1f9c10f791962de4667ac",
+      "skillPath": "skills/f-in-your-own-words/SKILL.md",
+      "source": "fannheyward/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fannheyward/skills.git",
+      "updatedAt": "2026-12-17T01:08:41.475Z"
     },
     "f-prune-instructions": {
       "commit": "faa3a5f5295d445eb69912e64784781b4025100e",
@@ -95,15 +119,15 @@
       "updatedAt": "2026-12-12T16:29:47.276Z"
     },
     "f-reframe": {
-      "commit": "9b9fccbe140b9375bf48a1df5a6b66d5b3a93197",
+      "commit": "f9189ce5ef7bec37411768b54a54a7474d9273d4",
       "installedAt": "2026-11-26T12:34:02.446Z",
       "pluginName": "fannheyward-skills",
-      "skillFolderHash": "35883ce93940d7a21c0328997466ad42cfdd45e6",
+      "skillFolderHash": "4f66169ac3c95554c1d9711aba5847a19315d199",
       "skillPath": "skills/f-reframe/SKILL.md",
       "source": "fannheyward/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/fannheyward/skills.git",
-      "updatedAt": "2026-11-26T12:34:02.446Z"
+      "updatedAt": "2026-12-17T10:49:04.512Z"
     },
     "f-review": {
       "commit": "703ded8fc84a999c16cab3e7bb98474b9e3b5120",
@@ -298,15 +322,15 @@
       "updatedAt": "2026-11-04T01:20:47.201Z"
     },
     "wayfinder": {
-      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "installedAt": "2026-11-04T01:20:47.206Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
+      "skillFolderHash": "d1a09107256c675ba10ad0947ca14f348e68accd",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-12T12:23:49.421Z"
+      "updatedAt": "2026-12-17T10:49:04.501Z"
     },
     "writing-for-agents": {
       "installedAt": "2026-11-04T01:20:47.207Z",

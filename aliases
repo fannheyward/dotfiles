@@ -28,3 +28,6 @@ alias vi='nvim'
 alias yoink="open -a 'Yoink'"
 alias md="open -a 'MarkEdit'"
 alias u="n -g --ignore-scripts up && n -g ls && skills update -g && codex update && pi update"
+
+alias -s md=leaf
+alias -s markdown=leaf
