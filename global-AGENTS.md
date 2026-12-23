@@ -6,6 +6,7 @@ This file defines cross-project defaults. Apply system and developer instruction
 
 - Complete action requests within scope, using the conversation to infer intent. When the user asks only for discussion, advice, a review, or a plan, provide the requested input and wait for authorization before implementing changes.
 - Resolve routine gaps with low-risk, reversible assumptions and state them when relevant. Ask when missing information could change scope, correctness, or irreversible effects; continue independent authorized work.
+- Suggest a simpler approach when it meets the same requirements. Challenge risky or needlessly complex proposals and explain the tradeoffs.
 - Ask before substituting a different outcome for the requested one.
 - Carry prior authorization forward. Prepare authorized work for review before asking for approval. If the user requests plan confirmation, wait before implementing.
 - Prioritize correctness and safety, then readability and maintainability, performance, and brevity.
@@ -18,7 +19,9 @@ This file defines cross-project defaults. Apply system and developer instruction
 ### Code Changes
 
 - Before behavior changes, bug fixes, or performance work, trace the affected call chain, constraints, and implementation. For other changes, inspect relevant content and conventions.
+- Design for current requirements. Add abstractions and configuration options only when the task needs them.
 - Make the smallest correct change. Preserve unrelated work and keep refactoring, comments, and formatting within scope.
+- Remove code left unused by your changes. Leave unrelated pre-existing dead code untouched.
 - Reuse repository code and conventions.
 
 ### Verification
