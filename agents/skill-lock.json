@@ -184,15 +184,15 @@
       "updatedAt": "2026-12-09T12:40:50.041Z"
     },
     "implement": {
-      "commit": "295a2de07ad67c3a37665d2784377a030dcffac4",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "installedAt": "2026-11-04T01:21:02.770Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "13f634ff0bde6f39cc7dc02bd775e9b685b70178",
+      "skillFolderHash": "7e91e521b65ef16ac637c5010151da9bf1f3ff72",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-15T09:58:42.671Z"
+      "updatedAt": "2026-12-28T02:24:25.480Z"
     },
     "implement-spec": {
       "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
@@ -206,25 +206,25 @@
       "updatedAt": "2026-12-06T02:13:54.174Z"
     },
     "improve-codebase-architecture": {
-      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "installedAt": "2026-11-04T01:21:02.770Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "613f044467ff738b3478f4bf1cdd876f34db7f74",
+      "skillFolderHash": "6fd33fb3ca9ce1aaad77dcd78dad6de1dd22a92c",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-15T01:03:01.725Z"
+      "updatedAt": "2026-12-28T02:24:25.484Z"
     },
     "kami": {
-      "commit": "4cd618e2462ea93d7b79d3f47259357ced269105",
+      "commit": "6cafcbccc200dc0bed295219915a3c8034150501",
       "installedAt": "2026-10-19T01:49:58.877Z",
-      "skillFolderHash": "4b03a58541cd5a459fdc4a16f19cafe394eed86d",
+      "skillFolderHash": "0f2aec6d25bff8cccd1e64a1b663794ed2f8f4f0",
       "skillPath": "skills/kami/SKILL.md",
       "source": "tw93/kami",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tw93/kami.git",
-      "updatedAt": "2026-12-04T06:46:17.962Z"
+      "updatedAt": "2026-12-28T02:24:25.533Z"
     },
     "pr": {
       "installedAt": "2026-09-30T01:00:48.232Z",
