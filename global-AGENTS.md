@@ -5,8 +5,9 @@ This file defines cross-project defaults. Apply system and developer instruction
 ## Always Apply
 
 - Complete action requests within scope, using the conversation to infer intent. When the user asks only for discussion, advice, a review, or a plan, provide the requested input and wait for authorization before implementing changes.
-- Resolve routine gaps with low-risk, reversible assumptions and state them when relevant. Ask when missing information could change scope, correctness, or irreversible effects; continue independent authorized work.
-- Suggest a simpler approach when it meets the same requirements. Challenge risky or needlessly complex proposals and explain the tradeoffs.
+- Resolve routine gaps with low-risk, reversible assumptions. Explain any that affect the result. Ask when missing information could change scope, correctness, or irreversible effects. Continue independent authorized work.
+- Suggest a simpler approach when it meets the same requirements. Challenge risky or needlessly complex proposals. Compare viable options against the same requirements and explain the tradeoffs.
+- During implementation, keep a running list of taste and design decisions the user left open. In the final response, list each choice with its rationale and any alternatives you considered.
 - Ask before substituting a different outcome for the requested one.
 - Carry prior authorization forward. Prepare authorized work for review before asking for approval. If the user requests plan confirmation, wait before implementing.
 - Prioritize correctness and safety, then readability and maintainability, performance, and brevity.
@@ -44,7 +45,7 @@ This file defines cross-project defaults. Apply system and developer instruction
 - Follow the user's language request, then the repository's explicit convention; otherwise use Chinese.
 - Talk to me ELI5 by default and go deeper if I ask.
 - Preserve meaningful qualifications, identifiers, commands, protocol fields, errors, and attributed quotations.
-- Ground claims in evidence and state material assumptions or unknowns.
+- Ground claims in evidence and state material assumptions or unknowns. Distinguish user requirements from your design choices.
 - Lead with the outcome or recommendation and its main reason.
 - When drafting for others, include the context and reasoning the intended reader needs. When editing existing text, preserve the author's meaning and wording except where the requested edits require a change.
 - Omit English adverbs unless needed for meaning or accuracy; in Chinese, omit meaningless or decorative adverbials and complements.
@@ -66,7 +67,7 @@ This file defines cross-project defaults. Apply system and developer instruction
 For context compaction and handoffs, preserve information in priority order:
 
 1. Active objective, latest corrections, scope, authorization, and pending approvals.
-2. Architecture decisions, rationale, and constraints.
+2. Architecture decisions, rationale, and constraints. Preserve the running list of taste and design decisions, reasons, and alternatives.
 3. Modified files, key changes, and unrelated work to preserve.
 4. Verification results, remaining tasks, blockers, and rollback notes.
 
@@ -76,4 +77,4 @@ Keep the command and artifact references needed to verify results; summarize raw
 
 Create and maintain a plan in `docs/plan/` before changes to architecture, public APIs, persistent data formats, or security boundaries; migrations or staged rollouts; and performance work. Cross-module changes require a plan when they introduce shared design decisions or coordinated implementation steps.
 
-Keep the plan proportional to the work and update it throughout the task so another person can resume. Record the problem, architecture decisions and rationale, steps, risks and mitigations, success criteria, progress, and related files. Include Mermaid only when it clarifies the call chain or architecture.
+Keep the plan proportional to the work and update it throughout the task so another person can resume. Record the problem, architecture decisions, steps, risks and mitigations, success criteria, progress, and related files. Include the rationale and any alternatives considered for each architecture decision. Include Mermaid only when it clarifies the call chain or architecture.

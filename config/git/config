@@ -41,3 +41,5 @@
 	diff = drift
 	show = drift
 	branch = false
+[checkout]
+	workers = 0
